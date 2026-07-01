@@ -15,7 +15,7 @@ pipeline {
             steps {
                 echo 'Building application...'
                 sh 'mkdir -p build'
-                sh 'echo "Build Successful" > build/output.txt'
+                sh 'echo "Build successful" > build/output.txt'
             }
         }
 
